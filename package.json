@@ -1,0 +1,48 @@
+{
+  "name": "@blissito/limesurvey-cli",
+  "version": "0.1.0",
+  "description": "Command line interface for LimeSurvey - the first complete CLI for LimeSurvey management",
+  "main": "./dist/index.js",
+  "bin": {
+    "lime": "./dist/cli.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node --test tests/**/*.test.js",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "limesurvey",
+    "cli",
+    "survey",
+    "automation",
+    "api",
+    "typescript"
+  ],
+  "author": "Blissito <hector@blissito.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "conf": "^12.0.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blissito/limesurvey-cli.git"
+  },
+  "homepage": "https://github.com/blissito/limesurvey-cli#readme",
+  "bugs": {
+    "url": "https://github.com/blissito/limesurvey-cli/issues"
+  }
+}
