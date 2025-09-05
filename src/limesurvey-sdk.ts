@@ -22,7 +22,8 @@ export class LimeSurveySDK {
 
   constructor(config: LimeSurveyConfig) {
     this.config = config;
-    this.baseUrl = `${config.url}/admin/remotecontrol`;
+    // LimeSurvey 5 requires index.php prefix for remote control API
+    this.baseUrl = `${config.url}/index.php/admin/remotecontrol`;
   }
 
   private async request(method: string, params: any[] = []): Promise<any> {

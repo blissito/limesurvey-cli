@@ -1,7 +1,7 @@
 {
-  "name": "limesurvey-cli",
-  "version": "0.1.0",
-  "description": "Command line interface for LimeSurvey - the first complete CLI for LimeSurvey management",
+  "name": "@blissito/limesurvey-cli",
+  "version": "1.0.0",
+  "description": "The first complete CLI for LimeSurvey management - Compatible with LimeSurvey 4.x and 5.x",
   "main": "./dist/index.js",
   "bin": {
     "lime": "./dist/cli.js"
@@ -16,11 +16,14 @@
   },
   "keywords": [
     "limesurvey",
+    "limesurvey-5",
     "cli",
     "survey",
     "automation",
     "api",
-    "typescript"
+    "typescript",
+    "remote-control",
+    "survey-management"
   ],
   "author": "Blissito <hector@blissito.com>",
   "license": "MIT",
@@ -28,9 +31,10 @@
     "node": ">=18.0.0"
   },
   "dependencies": {
+    "chalk": "^5.3.0",
     "commander": "^11.1.0",
     "conf": "^12.0.0",
-    "chalk": "^5.3.0",
+    "dotenv": "^17.2.2",
     "ora": "^8.0.1"
   },
   "devDependencies": {

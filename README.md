@@ -4,6 +4,7 @@
 
 [![npm version](https://badge.fury.io/js/%40blissito%2Flimesurvey-cli.svg)](https://badge.fury.io/js/%40blissito%2Flimesurvey-cli)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![LimeSurvey 5](https://img.shields.io/badge/LimeSurvey-5.x%20Compatible-green.svg)](https://www.limesurvey.org)
 
 ## ✨ Features
 
@@ -13,6 +14,7 @@
 - **📊 Multiple Output Formats** - Table view or JSON for scripting
 - **🔒 TypeScript First** - Full type safety and modern ES modules
 - **⚡ Zero Dependencies Core** - Lightweight with minimal dependencies
+- **🆕 LimeSurvey 5 Compatible** - Fully tested with latest LimeSurvey versions
 
 ## 🏆 Why LimeSurvey CLI?
 
