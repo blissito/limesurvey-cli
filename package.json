@@ -1,5 +1,5 @@
 {
-  "name": "@blissito/limesurvey-cli",
+  "name": "limesurvey-cli",
   "version": "1.0.0",
   "description": "The first complete CLI for LimeSurvey management - Compatible with LimeSurvey 4.x and 5.x",
   "main": "./dist/index.js",
